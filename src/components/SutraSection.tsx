@@ -38,7 +38,7 @@ export function SutraSection({
   return (
     <section id="kinh-phat" className="py-16">
       <div className="mx-auto max-w-[1200px] px-6">
-        <div className="flex flex-col gap-6 border-b border-[#E6DFD3] pb-8 lg:flex-row lg:items-end lg:justify-between">
+        <div className="lotus-heading flex flex-col gap-6 border-b border-[#E6DFD3] lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-xs font-medium tracking-wide text-[#78350F]">
               03 · Kinh Tạng &amp; Nghi Thức Trì Tụng

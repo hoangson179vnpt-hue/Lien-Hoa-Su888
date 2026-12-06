@@ -48,9 +48,18 @@
 /* Nền hoa văn hoa sen nhẹ, phủ toàn trang */
 .lotus-pattern {
   background-color: #FBF9F5;
-  background-image: url('/patterns/hoa-sen.svg');
+  background-image: url('/patterns/hoa-sen-vang.svg');
   background-size: 160px 160px;
   background-repeat: repeat;
+}
+
+/* Hoa văn sen nâu (cũ) cho nền khối tiêu đề mục */
+.lotus-heading {
+  background-color: #FBF9F5;
+  background-image: url('/patterns/hoa-sen.svg');
+  background-size: 140px 140px;
+  border-radius: 1rem;
+  padding: 1.5rem 1.25rem 2rem;
 }
 
 @media (max-width: 640px) {
