@@ -42,7 +42,7 @@ export function PilgrimageSection() {
   const active = openIndex !== null ? photos[openIndex] : null;
 
   return (
-    <section id="phat-tu-di-chua" className="border-b border-[#E6DFD3] bg-[#F4EFE6]/60 py-16">
+    <section id="phat-tu-di-chua" className="bg-[#F4EFE6]/60 py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="flex flex-col gap-6 border-b border-[#E6DFD3] pb-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
