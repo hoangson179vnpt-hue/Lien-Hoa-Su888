@@ -1,10 +1,10 @@
-# Hồ sơ cửa hàng Google Play: Liên Hoa Sư
+# Hồ sơ cửa hàng Google Play: Góc An Nhiên
 
 Soạn sẵn để dán vào Google Play Console. Phần trong dấu [ ] là việc bạn cần điền hoặc kiểm tra.
 
 ## Thông tin cơ bản
 
-- **Tên ứng dụng** (tối đa 30 ký tự): Liên Hoa Sư
+- **Tên ứng dụng** (tối đa 30 ký tự): Góc An Nhiên: Phật Pháp
 - **Ngôn ngữ mặc định:** Tiếng Việt (vi-VN)
 - **Loại:** Ứng dụng
 - **Miễn phí hay trả phí:** Miễn phí
@@ -18,7 +18,7 @@ Thư viện bài pháp, kinh Phật, thơ thiền và tôn ảnh cho tâm an tĩ
 
 ## Mô tả đầy đủ (tối đa 4000 ký tự)
 
-Liên Hoa Sư là thư viện Phật pháp gọn nhẹ, giúp bạn có một góc tĩnh lặng ngay trên điện thoại.
+Góc An Nhiên (Liên Hoa Sư) là thư viện Phật pháp gọn nhẹ, giúp bạn có một góc tĩnh lặng ngay trên điện thoại.
 
 Trong ứng dụng có:
 
