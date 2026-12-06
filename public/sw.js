@@ -1,6 +1,6 @@
 // Service worker của Liên Hoa Sư: giúp app mở được khi mất mạng.
 // Khi sửa nội dung app, đổi số phiên bản bên dưới để máy người dùng tải bản mới.
-const VERSION = 'v9';
+const VERSION = 'v10';
 const CACHE = `lien-hoa-su-${VERSION}`;
 const OFFLINE_URLS = ['/', '/index.html', '/manifest.json', '/favicon.ico', '/icon-192x192.png'];
 
@@ -28,6 +28,16 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // phông chữ Google... để trình duyệt tự xử lý
 
+  // Video, nhạc và yêu cầu Range: để trình duyệt tự tải (không lưu, tránh lỗi 206 làm treo app).
+  if (
+    req.headers.has('range') ||
+    req.destination === 'video' ||
+    req.destination === 'audio' ||
+    /\.(mp4|mp3|webm|wav)$/i.test(url.pathname)
+  ) {
+    return;
+  }
+
   // Mở trang: ưu tiên bản mới từ mạng, mất mạng thì dùng bản đã lưu.
   if (req.mode === 'navigate') {
     event.respondWith(
@@ -47,13 +57,16 @@ self.addEventListener('fetch', (event) => {
     caches.match(req).then((cached) => {
       const network = fetch(req)
         .then((res) => {
-          if (res.ok) {
+          if (res.status === 200) {
             const copy = res.clone();
-            caches.open(CACHE).then((c) => c.put(req, copy));
+            caches
+              .open(CACHE)
+              .then((c) => c.put(req, copy))
+              .catch(() => {});
           }
           return res;
         })
-        .catch(() => cached);
+        .catch(() => cached || Response.error());
       return cached || network;
     }),
   );
