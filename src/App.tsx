@@ -241,10 +241,11 @@ export default function App() {
         <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center">
           <div>
             <p className="font-serif text-xl font-semibold text-[#1C1917]">
-              Liên Hoa Sư
+              Góc An Nhiên
             </p>
             <p className="mt-1 text-xs text-[#57534E]">
-              Thư viện Phật Pháp, Kinh Tụng, Thi Ca &amp; Tôn Ảnh Tĩnh Lặng
+              Thư viện Phật pháp · Liên Hoa Sư<br />
+              Kinh Tụng, Thi Ca &amp; Tôn Ảnh Tĩnh Lặng
             </p>
           </div>
 

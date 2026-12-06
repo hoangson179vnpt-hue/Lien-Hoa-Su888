@@ -1,7 +1,7 @@
 import type { BuddhistSutra } from '../types/dharma';
 
 /**
- * Các bộ kinh bổ sung. Phần "commentary" là lược giải do Liên Hoa Sư tự biên soạn
+ * Các bộ kinh bổ sung. Phần "commentary" là lược giải do Góc An Nhiên tự biên soạn
  * bằng lời văn riêng (không sao chép bản dịch có bản quyền). Những câu kệ, danh hiệu
  * và chân ngôn trong phần "stanza" là văn truyền thống đã lưu hành rộng rãi.
  */

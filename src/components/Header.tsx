@@ -23,9 +23,12 @@ export function Header({ savedCount, onOpenSaved }: HeaderProps) {
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-8 px-6 py-4">
         <a
           href="#trang-chu"
-          className="font-serif text-2xl font-semibold tracking-tight text-[#1C1917] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#78350F]"
+          className="flex flex-col font-serif text-2xl font-semibold leading-tight tracking-tight text-[#1C1917] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#78350F]"
         >
-          Liên Hoa Sư
+          Góc An Nhiên
+          <span className="font-sans text-[10px] font-normal tracking-wide text-[#78716C]">
+            Thư viện Phật pháp · Liên Hoa Sư
+          </span>
         </a>
 
         <nav
