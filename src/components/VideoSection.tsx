@@ -19,7 +19,7 @@ export function VideoSection({
   return (
     <section id="video-phat-phap" className="bg-[#F4EFE6]/55 py-16">
       <div className="mx-auto max-w-[1200px] px-6">
-        <div className="flex flex-col gap-3 border-b border-[#E6DFD3] pb-8 sm:flex-row sm:items-end sm:justify-between">
+        <div className="lotus-heading flex flex-col gap-3 border-b border-[#E6DFD3] sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-xs font-medium tracking-wide text-[#78350F]">
               02 · Thiền Dẫn &amp; Pháp Thoại Hình Ảnh

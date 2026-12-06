@@ -27,7 +27,7 @@ export function PoetryAndGallerySection({
     <section id="tho-va-anh" className="bg-[#F4EFE6]/45 py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         {/* Part A: Zen & Buddhist Poetry */}
-        <div className="border-b border-[#E6DFD3] pb-8">
+        <div className="lotus-heading border-b border-[#E6DFD3]">
           <p className="text-xs font-medium tracking-wide text-[#78350F]">
             04 · Thi Ca Thiền Vị
           </p>
@@ -107,7 +107,7 @@ export function PoetryAndGallerySection({
         </div>
 
         {/* Part B: Buddha Art & Sacred Photography Gallery */}
-        <div id="hinh-anh-phat" className="mt-20 border-b border-[#E6DFD3] pb-8">
+        <div id="hinh-anh-phat" className="lotus-heading mt-20 border-b border-[#E6DFD3]">
           <p className="text-xs font-medium tracking-wide text-[#78350F]">
             05 · Triển Lãm Tôn Ảnh &amp; Thiền Tự
           </p>
