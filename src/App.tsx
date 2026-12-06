@@ -29,6 +29,7 @@ import { VideoSection } from './components/VideoSection';
 import { VideoTheaterModal } from './components/VideoTheaterModal';
 import { SutraSection } from './components/SutraSection';
 import { PoetryAndGallerySection } from './components/PoetryAndGallerySection';
+import { PilgrimageSection } from './components/PilgrimageSection';
 import { ArtworkLightboxModal } from './components/ArtworkLightboxModal';
 import { SavedDrawer } from './components/SavedDrawer';
 
@@ -220,6 +221,8 @@ export default function App() {
           onToggleSavePoem={handleToggleSavePoem}
           onToggleSaveArtwork={handleToggleSaveArtwork}
         />
+
+        <PilgrimageSection />
       </main>
 
       <footer className="border-t border-[#E6DFD3] bg-[#FBF9F5] py-10">
@@ -245,6 +248,9 @@ export default function App() {
             </a>
             <a href="#tho-va-anh" className="hover:text-[#78350F]">
               Thơ &amp; Hình Ảnh Phật
+            </a>
+            <a href="#phat-tu-di-chua" className="hover:text-[#78350F]">
+              Phật Tử Đi Chùa
             </a>
             <a href="/chinh-sach-quyen-rieng-tu.html" className="hover:text-[#78350F]">
               Chính sách quyền riêng tư

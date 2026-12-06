@@ -1,0 +1,213 @@
+export type PilgrimTag = 'Hành hương' | 'Lễ Phật' | 'Cảnh chùa' | 'Ban đêm';
+
+export interface PilgrimPhoto {
+  id: string;
+  src: string;
+  alt: string;
+  title: string;
+  caption: string;
+  tag: PilgrimTag;
+  orientation: 'portrait' | 'landscape';
+}
+
+export interface PilgrimVideo {
+  id: string;
+  src: string;
+  poster: string;
+  title: string;
+  description: string;
+  portrait: boolean;
+}
+
+export const PILGRIM_TAGS: ('Tất cả' | PilgrimTag)[] = [
+  'Tất cả',
+  'Hành hương',
+  'Lễ Phật',
+  'Cảnh chùa',
+  'Ban đêm',
+];
+
+const base = '/phat-tu-di-chua';
+
+/** Ảnh và video do chính chủ ứng dụng chụp trong các chuyến đi chùa. */
+export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
+  {
+    id: 'pt-01',
+    src: `${base}/p01.jpg`,
+    alt: 'Người hành hương dang tay trên bậc đá dài dẫn lên chùa, hai bên là cờ Phật giáo và lan can rồng đá',
+    title: 'Bậc đá lên chùa ngày xuân',
+    caption: 'Hàng trăm bậc đá, hai bên cờ Phật giáo rợp màu: mỗi bước lên là một bước chậm lại.',
+    tag: 'Hành hương',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-02',
+    src: `${base}/p02.jpg`,
+    alt: 'Phật tử mặc áo mưa leo bậc đá dưới băng rôn chào mừng hội xuân Yên Tử',
+    title: 'Dưới mưa xuân vẫn lên chùa',
+    caption: 'Áo mưa, bước chân đều, ai cũng lặng lẽ cùng nhau đi lên.',
+    tag: 'Hành hương',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-03',
+    src: `${base}/p03.jpg`,
+    alt: 'Sân chùa lát gạch đỏ ướt mưa, mái ngói cổ, đèn lồng đỏ và phật tử đang đi lễ',
+    title: 'Sân chùa sau cơn mưa',
+    caption: 'Hương trầm, đèn lồng đỏ và hoa cúc vàng trước hiên chánh điện.',
+    tag: 'Cảnh chùa',
+    orientation: 'landscape',
+  },
+  {
+    id: 'pt-04',
+    src: `${base}/p04.jpg`,
+    alt: 'Cổng chùa lớn treo biển Hội Xuân Yên Tử 2025, hai bên là câu đối vàng',
+    title: 'Cổng vào hội xuân',
+    caption: 'Bước qua cổng, tiếng ồn bên ngoài như dịu lại.',
+    tag: 'Cảnh chùa',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-05',
+    src: `${base}/p05.jpg`,
+    alt: 'Một phật tử đứng chắp tay lễ trước tượng Quán Thế Âm bên lư hương và hoa sen',
+    title: 'Lễ Phật trước tượng Quán Thế Âm',
+    caption: 'Nén hương nhỏ trước tôn tượng lớn: lời nguyện thầm gửi đến Bồ Tát.',
+    tag: 'Lễ Phật',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-06',
+    src: `${base}/p06.jpg`,
+    alt: 'Mái chùa nhiều tầng cong vút soi bóng bên hồ nước rộng dưới trời xanh',
+    title: 'Mái chùa cong bên hồ',
+    caption: 'Những tầng mái cong như cánh sen vươn ra mặt nước.',
+    tag: 'Cảnh chùa',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-07',
+    src: `${base}/p07.jpg`,
+    alt: 'Ngôi chùa lớn nhiều tầng mái đen giữa hồ nước, cờ đỏ và cờ Phật giáo bay trước chùa',
+    title: 'Ngôi chùa giữa mặt hồ',
+    caption: 'Núi, nước và mái chùa hòa vào nhau thành một bức tranh yên tĩnh.',
+    tag: 'Cảnh chùa',
+    orientation: 'landscape',
+  },
+  {
+    id: 'pt-08',
+    src: `${base}/p08.jpg`,
+    alt: 'Phật tử chắp tay trước tượng Phật nằm bằng đá trắng và các vị đệ tử quỳ hai bên',
+    title: 'Chắp tay trước tượng Phật nằm',
+    caption: 'Hình ảnh Đức Phật nhập Niết Bàn nhắc ta nhớ về vô thường.',
+    tag: 'Lễ Phật',
+    orientation: 'landscape',
+  },
+  {
+    id: 'pt-09',
+    src: `${base}/p09.jpg`,
+    alt: 'Phật tử chắp tay trước bảo tháp nhiều tầng mái cong',
+    title: 'Chắp tay trước bảo tháp',
+    caption: 'Tháp nhiều tầng vươn lên trời, người đứng dưới chân tháp chỉ cần một nụ cười hiền.',
+    tag: 'Lễ Phật',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-10',
+    src: `${base}/p10.jpg`,
+    alt: 'Tượng Quán Thế Âm trắng đứng trên đài sen và rồng, soi bóng xuống hồ nước',
+    title: 'Quán Thế Âm trên đài sen',
+    caption: 'Tượng trắng giữa trời xanh, cầu nhỏ dẫn đến chân đài sen.',
+    tag: 'Cảnh chùa',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-11',
+    src: `${base}/p11.jpg`,
+    alt: 'Rồng trắng uốn quanh đài sen dưới tượng Quán Thế Âm nhìn từ một phía khác',
+    title: 'Rồng bên đài sen',
+    caption: 'Nhìn từ phía khác, từng lớp vảy rồng và cánh sen hiện ra rất tỉ mỉ.',
+    tag: 'Cảnh chùa',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-12',
+    src: `${base}/p12.jpg`,
+    alt: 'Sân chùa có cây xanh, bồn cây cảnh, phật tử ngồi nghỉ và bảo tháp phía xa',
+    title: 'Sân chùa buổi trưa',
+    caption: 'Bóng cây, cây cảnh và những dải lụa cầu bình an đung đưa trong gió.',
+    tag: 'Cảnh chùa',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-13',
+    src: `${base}/p13.jpg`,
+    alt: 'Bậc đá dài đi xuống giữa rừng cây, có lan can xanh và du khách phía dưới',
+    title: 'Xuống núi sau buổi lễ',
+    caption: 'Đi xuống cũng cần chánh niệm như khi đi lên.',
+    tag: 'Hành hương',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-14',
+    src: `${base}/p14.jpg`,
+    alt: 'Nhiều phật tử cùng đi lên các bậc đá giữa rừng cây',
+    title: 'Cùng nhau lên núi',
+    caption: 'Người đi trước, người đi sau, đường lên chùa chưa bao giờ vắng.',
+    tag: 'Hành hương',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-15',
+    src: `${base}/p15.jpg`,
+    alt: 'Ban đêm, tượng lớn trên núi được chiếu sáng phía trên đài hoa sen, vườn hoa nhiều màu phía trước',
+    title: 'Đêm bên tượng lớn trên núi',
+    caption: 'Vườn hoa rực rỡ dưới chân đài, tượng đứng lặng lẽ giữa trời đêm.',
+    tag: 'Ban đêm',
+    orientation: 'portrait',
+  },
+  {
+    id: 'pt-16',
+    src: `${base}/p16.jpg`,
+    alt: 'Quảng trường ban đêm, đông phật tử hướng về tượng lớn trên đài nhiều tầng sáng đèn',
+    title: 'Quảng trường đêm hành lễ',
+    caption: 'Hàng trăm người cùng đứng yên, cùng nhìn về một hướng.',
+    tag: 'Ban đêm',
+    orientation: 'portrait',
+  },
+];
+
+export const PILGRIM_VIDEOS: PilgrimVideo[] = [
+  {
+    id: 'pv-01',
+    src: `${base}/v1.mp4`,
+    poster: `${base}/v1-poster.jpg`,
+    title: 'Hành lang chùa nhìn ra hồ',
+    description: 'Đứng trên hành lang mái cong, nhìn mặt hồ rộng và dãy núi xa trong gió chiều.',
+    portrait: true,
+  },
+  {
+    id: 'pv-02',
+    src: `${base}/v2.mp4`,
+    poster: `${base}/v2-poster.jpg`,
+    title: 'Con đường dẫn ra ngôi chùa bên hồ',
+    description: 'Đi bộ trên lối đá ven hồ, cờ Phật giáo và cờ đỏ bay trước ngôi chùa lớn.',
+    portrait: false,
+  },
+  {
+    id: 'pv-03',
+    src: `${base}/v3.mp4`,
+    poster: `${base}/v3-poster.jpg`,
+    title: 'Dãy kinh luân dát vàng',
+    description: 'Hành lang gỗ dài với hàng kinh luân (bánh xe pháp). Người đi qua nhẹ tay quay từng chiếc.',
+    portrait: true,
+  },
+  {
+    id: 'pv-04',
+    src: `${base}/v4.mp4`,
+    poster: `${base}/v4-poster.jpg`,
+    title: 'Đêm xanh bên tượng Phật nằm',
+    description: 'Ánh đèn xanh phủ lên tượng Phật nằm bên mặt hồ khi trời đã tối.',
+    portrait: true,
+  },
+];

@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: '#video-phat-phap', label: 'Video' },
   { href: '#kinh-phat', label: 'Kinh Phật' },
   { href: '#tho-va-anh', label: 'Thơ & Ảnh' },
+  { href: '#phat-tu-di-chua', label: 'Đi Chùa' },
 ];
 
 export function Header({ savedCount, onOpenSaved }: HeaderProps) {
