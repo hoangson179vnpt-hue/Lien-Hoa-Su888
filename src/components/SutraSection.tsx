@@ -98,7 +98,7 @@ export function SutraSection({
                     }`}
                   >
                     <p className="text-xs tabular-nums text-[#78716C]">
-                      0{index + 1} · {sutra.chantMinutes} phút tụng
+                      {String(index + 1).padStart(2, '0')} · {sutra.chantMinutes} phút tụng
                     </p>
                     <p className="mt-1 font-serif text-xl font-semibold text-[#1C1917]">
                       {sutra.title}
@@ -207,7 +207,7 @@ export function SutraSection({
                 >
                   <div className="flex items-baseline gap-4">
                     <span className="font-serif text-sm font-semibold tabular-nums text-[#78716C]">
-                      0{idx + 1}
+                      {String(idx + 1).padStart(2, '0')}
                     </span>
                     <div className="flex-1">
                       <p className="font-serif text-xl leading-[1.7] text-[#1C1917] sm:text-[22px]">

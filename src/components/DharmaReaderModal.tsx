@@ -272,7 +272,7 @@ export function DharmaReaderModal({
                 {talk.takeaways.map((point, idx) => (
                   <li key={idx} className="flex gap-3">
                     <span className="font-serif text-base font-semibold text-[#78350F] tabular-nums">
-                      0{idx + 1}.
+                      {String(idx + 1).padStart(2, '0')}.
                     </span>
                     <span className={nightMode ? 'text-stone-300' : 'text-[#44403C]'}>
                       {point}

@@ -5,6 +5,8 @@ import type {
   DharmaVideo,
   ZenPoem,
 } from '../types/dharma';
+import { EXTRA_ARTWORKS, EXTRA_POEMS, EXTRA_TALKS } from './extraContent';
+import { EXTRA_SUTRAS } from './extraSutras';
 
 export const IMAGES = {
   heroSanctuary: '/src/assets/images/hero_buddha_sanctuary_1795826761737.jpg',
@@ -15,7 +17,7 @@ export const IMAGES = {
   lotusDawn: '/src/assets/images/lotus_dawn_reflection_1795826763719.jpg',
 } as const;
 
-export const DHARMA_TALKS: DharmaTalk[] = [
+const BASE_DHARMA_TALKS: DharmaTalk[] = [
   {
     id: 'talk-buoc-chan-an-lac',
     title: 'An Nhiên Giữa Dòng Đời Vô Thường',
@@ -290,7 +292,7 @@ export const DHARMA_VIDEOS: DharmaVideo[] = [
   },
 ];
 
-export const BUDDHIST_SUTRAS: BuddhistSutra[] = [
+const BASE_BUDDHIST_SUTRAS: BuddhistSutra[] = [
   {
     id: 'sutra-bat-nha',
     title: 'Bát Nhã Ba La Mật Đa Tâm Kinh',
@@ -463,7 +465,7 @@ export const BUDDHIST_SUTRAS: BuddhistSutra[] = [
   },
 ];
 
-export const ZEN_POEMS: ZenPoem[] = [
+const BASE_ZEN_POEMS: ZenPoem[] = [
   {
     id: 'poem-cao-tat-thi-chung',
     title: 'Cáo Tật Thị Chúng',
@@ -552,7 +554,7 @@ export const ZEN_POEMS: ZenPoem[] = [
   },
 ];
 
-export const BUDDHA_ARTWORKS: BuddhaArtwork[] = [
+const BASE_BUDDHA_ARTWORKS: BuddhaArtwork[] = [
   {
     id: 'art-shakyamuni-courtyard',
     accessionNo: 'LHT.2026.01',
@@ -638,3 +640,11 @@ export const BUDDHA_ARTWORKS: BuddhaArtwork[] = [
       'Nhìn mặt nước soi bóng mây trời, ta nhận ra khi tâm lắng yên, vạn vật tự nhiên hiện rõ nguyên vẹn.',
   },
 ];
+
+export const DHARMA_TALKS: DharmaTalk[] = [...BASE_DHARMA_TALKS, ...EXTRA_TALKS];
+
+export const BUDDHIST_SUTRAS: BuddhistSutra[] = [...BASE_BUDDHIST_SUTRAS, ...EXTRA_SUTRAS];
+
+export const ZEN_POEMS: ZenPoem[] = [...BASE_ZEN_POEMS, ...EXTRA_POEMS];
+
+export const BUDDHA_ARTWORKS: BuddhaArtwork[] = [...BASE_BUDDHA_ARTWORKS, ...EXTRA_ARTWORKS];
