@@ -36,7 +36,7 @@ export function SutraSection({
   };
 
   return (
-    <section id="kinh-phat" className="border-b border-[#E6DFD3] bg-[#FBF9F5] py-16">
+    <section id="kinh-phat" className="py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="flex flex-col gap-6 border-b border-[#E6DFD3] pb-8 lg:flex-row lg:items-end lg:justify-between">
           <div>

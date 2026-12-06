@@ -29,6 +29,7 @@ import { VideoSection } from './components/VideoSection';
 import { VideoTheaterModal } from './components/VideoTheaterModal';
 import { SutraSection } from './components/SutraSection';
 import { PoetryAndGallerySection } from './components/PoetryAndGallerySection';
+import { LotusDivider, LotusMark } from './components/LotusOrnament';
 import { PilgrimageSection } from './components/PilgrimageSection';
 import { ArtworkLightboxModal } from './components/ArtworkLightboxModal';
 import { SavedDrawer } from './components/SavedDrawer';
@@ -171,7 +172,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] text-[#1C1917]">
+    <div className="lotus-pattern min-h-screen text-[#1C1917]">
       <Header
         savedCount={savedItems.length}
         onOpenSaved={() => setSavedDrawerOpen(true)}
@@ -188,6 +189,8 @@ export default function App() {
           }}
         />
 
+        <LotusDivider />
+
         <DharmaTalksSection
           talks={DHARMA_TALKS}
           savedItems={savedItems}
@@ -195,12 +198,16 @@ export default function App() {
           onToggleSave={handleToggleSaveTalk}
         />
 
+        <LotusDivider />
+
         <VideoSection
           videos={DHARMA_VIDEOS}
           savedItems={savedItems}
           onPlayVideo={setActiveVideo}
           onToggleSave={handleToggleSaveVideo}
         />
+
+        <LotusDivider />
 
         <SutraSection
           sutras={BUDDHIST_SUTRAS}
@@ -213,6 +220,8 @@ export default function App() {
           onToggleSave={handleToggleSaveSutra}
         />
 
+        <LotusDivider />
+
         <PoetryAndGallerySection
           poems={ZEN_POEMS}
           artworks={BUDDHA_ARTWORKS}
@@ -222,10 +231,13 @@ export default function App() {
           onToggleSaveArtwork={handleToggleSaveArtwork}
         />
 
+        <LotusDivider />
+
         <PilgrimageSection />
       </main>
 
-      <footer className="border-t border-[#E6DFD3] bg-[#FBF9F5] py-10">
+      <footer className="relative border-t border-[#E6DFD3] bg-[#FBF9F5]/90 py-10">
+        <LotusMark className="pointer-events-none absolute -top-6 left-1/2 h-12 w-12 -translate-x-1/2 rounded-full bg-[#FBF9F5] p-1 text-[#78350F]/60" />
         <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center">
           <div>
             <p className="font-serif text-xl font-semibold text-[#1C1917]">

@@ -3,6 +3,7 @@ import { Volume2 } from 'lucide-react';
 import { IMAGES } from '../data/buddhistContent';
 import { ArchivalImage } from './ArchivalImage';
 import { playSingingBowl } from '../utils/sound';
+import { LotusMark } from './LotusOrnament';
 
 interface HeroSectionProps {
   onReadFeaturedTalk: () => void;
@@ -26,9 +27,11 @@ export function HeroSection({ onReadFeaturedTalk, counts }: HeroSectionProps) {
   return (
     <section
       id="trang-chu"
-      className="border-b border-[#E6DFD3] bg-[#FBF9F5]"
+      className="relative overflow-hidden"
     >
-      <div className="mx-auto max-w-[1200px] px-6 py-12 lg:py-16">
+      <LotusMark className="pointer-events-none absolute -left-24 -top-28 h-[420px] w-[420px] text-[#78350F] opacity-[0.07] sm:h-[520px] sm:w-[520px]" />
+      <LotusMark className="pointer-events-none absolute -bottom-32 -right-24 hidden h-[460px] w-[460px] text-[#78350F] opacity-[0.06] lg:block" />
+      <div className="relative mx-auto max-w-[1200px] px-6 py-12 lg:py-16">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch">
           <div className="flex flex-col justify-between lg:col-span-6 lg:pr-6">
             <div>
