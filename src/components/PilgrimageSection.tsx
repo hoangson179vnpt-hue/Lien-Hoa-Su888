@@ -2,18 +2,21 @@ import { useCallback, useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import {
   PILGRIM_PHOTOS,
-  PILGRIM_TAGS,
+  PILGRIM_PLACES,
   PILGRIM_VIDEOS,
   type PilgrimPhoto,
-  type PilgrimTag,
+  type PilgrimPlace,
+  type PilgrimVideo,
 } from '../data/pilgrimage';
 
 export function PilgrimageSection() {
-  const [tag, setTag] = useState<'Tất cả' | PilgrimTag>('Tất cả');
+  const [place, setPlace] = useState<'Tất cả' | PilgrimPlace>('Tất cả');
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const photos: PilgrimPhoto[] =
-    tag === 'Tất cả' ? PILGRIM_PHOTOS : PILGRIM_PHOTOS.filter((p) => p.tag === tag);
+    place === 'Tất cả' ? PILGRIM_PHOTOS : PILGRIM_PHOTOS.filter((p) => p.place === place);
+  const videos: PilgrimVideo[] =
+    place === 'Tất cả' ? PILGRIM_VIDEOS : PILGRIM_VIDEOS.filter((v) => v.place === place);
 
   const close = useCallback(() => setOpenIndex(null), []);
   const prev = useCallback(
@@ -50,23 +53,23 @@ export function PilgrimageSection() {
               Những Chuyến Hành Hương
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#57534E]">
-              Hình ảnh và video ghi lại những buổi đi chùa, lễ Phật và lên núi hành hương.
+              Hình ảnh và video từ Núi Bà Đen, Chùa Tam Chúc, Chùa Gò Kén và Yên Tử: những buổi đi chùa, lễ Phật và lên núi hành hương.
             </p>
           </div>
 
           <div
             role="group"
-            aria-label="Lọc ảnh theo chủ đề"
+            aria-label="Lọc theo địa điểm"
             className="flex w-fit max-w-full flex-wrap items-center gap-1 rounded-xl bg-[#FBF9F5] p-1"
           >
-            {PILGRIM_TAGS.map((t) => (
+            {PILGRIM_PLACES.map((t) => (
               <button
                 key={t}
                 type="button"
-                onClick={() => setTag(t)}
-                aria-pressed={tag === t}
+                onClick={() => setPlace(t)}
+                aria-pressed={place === t}
                 className={`rounded-lg px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-colors cursor-pointer ${
-                  tag === t
+                  place === t
                     ? 'bg-[#78350F] text-[#FBF9F5]'
                     : 'text-[#57534E] hover:text-[#1C1917]'
                 }`}
@@ -77,9 +80,11 @@ export function PilgrimageSection() {
           </div>
         </div>
 
-        <h3 className="mt-10 font-serif text-2xl font-semibold text-[#1C1917]">Video</h3>
+        {videos.length > 0 && (
+          <h3 className="mt-10 font-serif text-2xl font-semibold text-[#1C1917]">Video</h3>
+        )}
         <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {PILGRIM_VIDEOS.map((v) => (
+          {videos.map((v) => (
             <figure
               key={v.id}
               className="overflow-hidden rounded-xl border border-[#E6DFD3] bg-white"
@@ -122,7 +127,7 @@ export function PilgrimageSection() {
                 className="w-full transition-transform duration-300 group-hover:scale-[1.02]"
               />
               <span className="block p-3">
-                <span className="block text-[11px] text-[#78716C]">{p.tag}</span>
+                <span className="block text-[11px] text-[#78716C]">{p.place} · {p.tag}</span>
                 <span className="mt-0.5 block font-serif text-base font-semibold text-[#1C1917]">
                   {p.title}
                 </span>
@@ -182,6 +187,7 @@ export function PilgrimageSection() {
           </div>
 
           <div className="px-6 py-4 text-center text-[#FBF9F5]" onClick={(e) => e.stopPropagation()}>
+            <p className="text-xs text-[#D6CEBE]">{active.place}</p>
             <p className="font-serif text-xl font-semibold">{active.title}</p>
             <p className="mx-auto mt-1 max-w-xl text-sm text-[#D6CEBE]">{active.caption}</p>
           </div>

@@ -1,3 +1,5 @@
+export type PilgrimPlace = 'Núi Bà Đen' | 'Chùa Tam Chúc' | 'Chùa Gò Kén' | 'Yên Tử';
+
 export type PilgrimTag = 'Hành hương' | 'Lễ Phật' | 'Cảnh chùa' | 'Ban đêm';
 
 export interface PilgrimPhoto {
@@ -6,6 +8,7 @@ export interface PilgrimPhoto {
   alt: string;
   title: string;
   caption: string;
+  place: PilgrimPlace;
   tag: PilgrimTag;
   orientation: 'portrait' | 'landscape';
 }
@@ -16,15 +19,17 @@ export interface PilgrimVideo {
   poster: string;
   title: string;
   description: string;
+  /** Bỏ trống nếu chưa biết địa điểm: video chỉ hiện ở mục Tất cả. */
+  place?: PilgrimPlace;
   portrait: boolean;
 }
 
-export const PILGRIM_TAGS: ('Tất cả' | PilgrimTag)[] = [
+export const PILGRIM_PLACES: ('Tất cả' | PilgrimPlace)[] = [
   'Tất cả',
-  'Hành hương',
-  'Lễ Phật',
-  'Cảnh chùa',
-  'Ban đêm',
+  'Núi Bà Đen',
+  'Chùa Tam Chúc',
+  'Chùa Gò Kén',
+  'Yên Tử',
 ];
 
 const base = '/phat-tu-di-chua';
@@ -33,6 +38,7 @@ const base = '/phat-tu-di-chua';
 export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   {
     id: 'pt-01',
+    place: 'Yên Tử',
     src: `${base}/p01.jpg`,
     alt: 'Người hành hương dang tay trên bậc đá dài dẫn lên chùa, hai bên là cờ Phật giáo và lan can rồng đá',
     title: 'Bậc đá lên chùa ngày xuân',
@@ -42,6 +48,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-02',
+    place: 'Yên Tử',
     src: `${base}/p02.jpg`,
     alt: 'Phật tử mặc áo mưa leo bậc đá dưới băng rôn chào mừng hội xuân Yên Tử',
     title: 'Dưới mưa xuân vẫn lên chùa',
@@ -51,6 +58,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-03',
+    place: 'Yên Tử',
     src: `${base}/p03.jpg`,
     alt: 'Sân chùa lát gạch đỏ ướt mưa, mái ngói cổ, đèn lồng đỏ và phật tử đang đi lễ',
     title: 'Sân chùa sau cơn mưa',
@@ -60,6 +68,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-04',
+    place: 'Yên Tử',
     src: `${base}/p04.jpg`,
     alt: 'Cổng chùa lớn treo biển Hội Xuân Yên Tử 2025, hai bên là câu đối vàng',
     title: 'Cổng vào hội xuân',
@@ -69,6 +78,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-05',
+    place: 'Chùa Gò Kén',
     src: `${base}/p05.jpg`,
     alt: 'Một phật tử đứng chắp tay lễ trước tượng Quán Thế Âm bên lư hương và hoa sen',
     title: 'Lễ Phật trước tượng Quán Thế Âm',
@@ -78,6 +88,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-06',
+    place: 'Chùa Tam Chúc',
     src: `${base}/p06.jpg`,
     alt: 'Mái chùa nhiều tầng cong vút soi bóng bên hồ nước rộng dưới trời xanh',
     title: 'Mái chùa cong bên hồ',
@@ -87,6 +98,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-07',
+    place: 'Chùa Tam Chúc',
     src: `${base}/p07.jpg`,
     alt: 'Ngôi chùa lớn nhiều tầng mái đen giữa hồ nước, cờ đỏ và cờ Phật giáo bay trước chùa',
     title: 'Ngôi chùa giữa mặt hồ',
@@ -96,6 +108,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-08',
+    place: 'Chùa Gò Kén',
     src: `${base}/p08.jpg`,
     alt: 'Phật tử chắp tay trước tượng Phật nằm bằng đá trắng và các vị đệ tử quỳ hai bên',
     title: 'Chắp tay trước tượng Phật nằm',
@@ -105,6 +118,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-09',
+    place: 'Chùa Gò Kén',
     src: `${base}/p09.jpg`,
     alt: 'Phật tử chắp tay trước bảo tháp nhiều tầng mái cong',
     title: 'Chắp tay trước bảo tháp',
@@ -114,6 +128,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-10',
+    place: 'Chùa Gò Kén',
     src: `${base}/p10.jpg`,
     alt: 'Tượng Quán Thế Âm trắng đứng trên đài sen và rồng, soi bóng xuống hồ nước',
     title: 'Quán Thế Âm trên đài sen',
@@ -123,6 +138,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-11',
+    place: 'Chùa Gò Kén',
     src: `${base}/p11.jpg`,
     alt: 'Rồng trắng uốn quanh đài sen dưới tượng Quán Thế Âm nhìn từ một phía khác',
     title: 'Rồng bên đài sen',
@@ -132,6 +148,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-12',
+    place: 'Chùa Gò Kén',
     src: `${base}/p12.jpg`,
     alt: 'Sân chùa có cây xanh, bồn cây cảnh, phật tử ngồi nghỉ và bảo tháp phía xa',
     title: 'Sân chùa buổi trưa',
@@ -141,6 +158,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-13',
+    place: 'Núi Bà Đen',
     src: `${base}/p13.jpg`,
     alt: 'Bậc đá dài đi xuống giữa rừng cây, có lan can xanh và du khách phía dưới',
     title: 'Xuống núi sau buổi lễ',
@@ -150,6 +168,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-14',
+    place: 'Núi Bà Đen',
     src: `${base}/p14.jpg`,
     alt: 'Nhiều phật tử cùng đi lên các bậc đá giữa rừng cây',
     title: 'Cùng nhau lên núi',
@@ -159,6 +178,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-15',
+    place: 'Núi Bà Đen',
     src: `${base}/p15.jpg`,
     alt: 'Ban đêm, tượng lớn trên núi được chiếu sáng phía trên đài hoa sen, vườn hoa nhiều màu phía trước',
     title: 'Đêm bên tượng lớn trên núi',
@@ -168,6 +188,7 @@ export const PILGRIM_PHOTOS: PilgrimPhoto[] = [
   },
   {
     id: 'pt-16',
+    place: 'Núi Bà Đen',
     src: `${base}/p16.jpg`,
     alt: 'Quảng trường ban đêm, đông phật tử hướng về tượng lớn trên đài nhiều tầng sáng đèn',
     title: 'Quảng trường đêm hành lễ',
@@ -182,16 +203,18 @@ export const PILGRIM_VIDEOS: PilgrimVideo[] = [
     id: 'pv-01',
     src: `${base}/v1.mp4`,
     poster: `${base}/v1-poster.jpg`,
-    title: 'Hành lang chùa nhìn ra hồ',
+    title: 'Chùa Tam Chúc: hành lang nhìn ra hồ',
     description: 'Đứng trên hành lang mái cong, nhìn mặt hồ rộng và dãy núi xa trong gió chiều.',
+    place: 'Chùa Tam Chúc',
     portrait: true,
   },
   {
     id: 'pv-02',
     src: `${base}/v2.mp4`,
     poster: `${base}/v2-poster.jpg`,
-    title: 'Con đường dẫn ra ngôi chùa bên hồ',
+    title: 'Chùa Tam Chúc: đường ra ngôi chùa bên hồ',
     description: 'Đi bộ trên lối đá ven hồ, cờ Phật giáo và cờ đỏ bay trước ngôi chùa lớn.',
+    place: 'Chùa Tam Chúc',
     portrait: false,
   },
   {
