@@ -229,8 +229,8 @@ export const PILGRIM_VIDEOS: PilgrimVideo[] = [
     id: 'pv-04',
     src: `${base}/v4.mp4`,
     poster: `${base}/v4-poster.jpg`,
-    title: 'Đêm xanh bên tượng Phật nằm',
-    description: 'Ánh đèn xanh phủ lên tượng Phật nằm bên mặt hồ khi trời đã tối.',
-    portrait: true,
+    title: 'Đêm bên tượng Phật Di Lặc',
+    description: 'Tượng Phật Di Lặc tươi cười giữa ánh đèn nhiều màu và những vòi nước nhảy múa về đêm.',
+    portrait: false,
   },
 ];
