@@ -44,10 +44,10 @@ export function DharmaTalksSection({
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="lotus-heading flex flex-col gap-6 border-b border-[#E6DFD3] lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-wide text-[#B45309]">
+            <p className="text-xs font-medium tracking-wide text-[#A16207]">
               01 · Chánh Pháp Khai Thị
             </p>
-            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
+            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#8B5E0F] sm:text-4xl">
               Bài Pháp Thoại Tuyển Chọn
             </h2>
           </div>

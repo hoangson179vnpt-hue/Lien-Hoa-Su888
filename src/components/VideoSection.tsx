@@ -21,10 +21,10 @@ export function VideoSection({
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="lotus-heading flex flex-col gap-3 border-b border-[#E6DFD3] sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-wide text-[#B45309]">
+            <p className="text-xs font-medium tracking-wide text-[#A16207]">
               02 · Thiền Dẫn &amp; Pháp Thoại Hình Ảnh
             </p>
-            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
+            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#8B5E0F] sm:text-4xl">
               Video Thiền Tập &amp; Quán Chiếu
             </h2>
           </div>
