@@ -131,7 +131,7 @@ export function DharmaTalksSection({
                       <span>{leadTalk.publishedDate}</span>
                     </div>
 
-                    <h3 className="editorial-balance mt-4 font-serif text-3xl font-semibold leading-tight text-[#1C1917]">
+                    <h3 className="editorial-balance mt-4 font-serif text-3xl font-semibold leading-tight text-[#7A1F1F]">
                       {leadTalk.title}
                     </h3>
 
@@ -216,7 +216,7 @@ export function DharmaTalksSection({
                           <span className="tabular-nums">{talk.readMinutes} phút đọc</span>
                         </div>
 
-                        <h3 className="mt-3 font-serif text-2xl font-semibold leading-snug text-[#1C1917]">
+                        <h3 className="mt-3 font-serif text-2xl font-semibold leading-snug text-[#7A1F1F]">
                           {talk.title}
                         </h3>
 

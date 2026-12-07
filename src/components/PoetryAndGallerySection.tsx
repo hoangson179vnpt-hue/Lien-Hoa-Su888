@@ -54,7 +54,7 @@ export function PoetryAndGallerySection({
                       <p className="text-xs text-[#78716C]">
                         {poem.author} · {poem.era}
                       </p>
-                      <h3 className="mt-1.5 font-serif text-2xl font-semibold text-[#1C1917]">
+                      <h3 className="mt-1.5 font-serif text-2xl font-semibold text-[#7A1F1F]">
                         {poem.title}
                       </h3>
                     </div>
@@ -150,7 +150,7 @@ export function PoetryAndGallerySection({
                     <p className="text-[11px] font-medium tracking-wide text-[#78716C] tabular-nums">
                       {artwork.accessionNo} · {artwork.subject}
                     </p>
-                    <h3 className="mt-1.5 font-serif text-xl font-semibold text-[#1C1917]">
+                    <h3 className="mt-1.5 font-serif text-xl font-semibold text-[#7A1F1F]">
                       {artwork.title}
                     </h3>
                     <p className="mt-2 text-xs leading-relaxed text-[#57534E]">

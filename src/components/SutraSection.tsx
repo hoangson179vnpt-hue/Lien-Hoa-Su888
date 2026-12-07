@@ -100,7 +100,7 @@ export function SutraSection({
                     <p className="text-xs tabular-nums text-[#78716C]">
                       {String(index + 1).padStart(2, '0')} · {sutra.chantMinutes} phút tụng
                     </p>
-                    <p className="mt-1 font-serif text-xl font-semibold text-[#1C1917]">
+                    <p className="mt-1 font-serif text-xl font-semibold text-[#7A1F1F]">
                       {sutra.title}
                     </p>
                     <p className="mt-0.5 text-xs text-[#57534E]">{sutra.tradition}</p>
@@ -176,7 +176,7 @@ export function SutraSection({
                 <p className="text-xs text-[#78716C]">
                   {activeSutra.paliOrSanskrit} · {activeSutra.tradition}
                 </p>
-                <h3 className="mt-2 font-serif text-3xl font-semibold text-[#8B5E0F] sm:text-4xl">
+                <h3 className="mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
                   {activeSutra.title}
                 </h3>
               </div>

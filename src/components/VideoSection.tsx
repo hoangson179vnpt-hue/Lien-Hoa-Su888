@@ -57,7 +57,7 @@ export function VideoSection({
                       <p className="text-xs text-stone-200">
                         {video.topic} · <span className="tabular-nums">{formatDuration(video.durationSec)}</span>
                       </p>
-                      <h3 className="mt-1 font-serif text-2xl font-semibold leading-snug">
+                      <h3 className="mt-1 font-serif text-2xl font-semibold leading-snug text-[#7A1F1F]">
                         {video.title}
                       </h3>
                     </div>
