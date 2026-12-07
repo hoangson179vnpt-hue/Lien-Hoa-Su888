@@ -23,6 +23,7 @@ import {
 } from './utils/library';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
+import { FeaturedMoment } from './components/FeaturedMoment';
 import { DharmaTalksSection } from './components/DharmaTalksSection';
 import { DharmaReaderModal } from './components/DharmaReaderModal';
 import { VideoSection } from './components/VideoSection';
@@ -188,6 +189,8 @@ export default function App() {
             poemsAndArt: ZEN_POEMS.length + BUDDHA_ARTWORKS.length,
           }}
         />
+
+        <FeaturedMoment />
 
         <LotusDivider />
 
