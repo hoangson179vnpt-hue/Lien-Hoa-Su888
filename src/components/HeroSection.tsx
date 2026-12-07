@@ -81,14 +81,14 @@ export function HeroSection({ onReadFeaturedTalk, counts }: HeroSectionProps) {
             <figure className="flex h-full flex-col overflow-hidden rounded-xl border border-[#E6DFD3] bg-[#F4EFE6]">
               <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] lg:min-h-[440px]">
                 <ArchivalImage
-                  src="/images/phat-vang-hao-quang.jpg"
-                  alt="Tôn tượng Đức Phật vàng ngồi thiền trên đài sen, hào quang rực sáng, hai bên là bình hoa sen và khói hương"
+                  src="/images/phat-vang-hao-quang.svg"
+                  alt="Hình họa Đức Phật vàng ngồi thiền trên đài sen, hào quang rực sáng, hai bên là bình hoa sen"
                   title="Tôn tượng Đức Phật"
                   className="h-full w-full object-cover"
                 />
               </div>
               <figcaption className="border-t border-[#E6DFD3] bg-[#FBF9F5] px-5 py-3 text-xs text-[#57534E]">
-                Tôn tượng Đức Phật trên đài sen · Hào quang và hương trầm
+                Hình họa Đức Phật trên đài sen · Hào quang và hoa sen
               </figcaption>
             </figure>
           </div>
