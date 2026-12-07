@@ -1,6 +1,6 @@
 import type { BuddhaArtwork, DharmaTalk, ZenPoem } from '../types/dharma';
 
-/** Hình ảnh trong app: 8 ảnh/tranh sưu tầm (jpg) và 2 hình minh họa vector tự vẽ (vuLan, dauNam). */
+/** Hình ảnh trong app: 9 ảnh/tranh sưu tầm (jpg) và 1 hình minh họa vector tự vẽ (dauNam). */
 export const EXTRA_IMAGES = {
   diaTang: '/images/dia-tang-bo-tat.jpg',
   quanAm: '/images/quan-the-am-binh-duong-lieu.jpg',
@@ -10,7 +10,7 @@ export const EXTRA_IMAGES = {
   tamQuan: '/images/tam-quan-chua-co.jpg',
   chuaNui: '/images/chua-nui-suong-mu.jpg',
   dangHuong: '/images/phat-tu-dang-huong.jpg',
-  vuLan: '/images/le-vu-lan-hoa-dang.svg',
+  vuLan: '/images/le-vu-lan-hoa-dang.jpg',
   dauNam: '/images/di-chua-dau-nam.svg',
 } as const;
 
@@ -285,13 +285,13 @@ export const EXTRA_ARTWORKS: BuddhaArtwork[] = [
     id: 'art-le-vu-lan-hoa-dang',
     accessionNo: 'LHT.2026.15',
     title: 'Đêm Vu Lan Thả Hoa Đăng',
-    subject: 'Cảnh lễ Vu Lan bên chùa',
-    medium: 'Tranh minh họa vector do Góc An Nhiên vẽ',
-    lighting: 'Đèn hoa đăng trên mặt nước đêm',
+    subject: 'Lễ thả hoa đăng bên hồ sen',
+    medium: 'Ảnh sưu tầm',
+    lighting: 'Ánh đèn hoa đăng vàng trên mặt nước đêm',
     image: EXTRA_IMAGES.vuLan,
-    alt: 'Những ngọn đèn hoa sen thả trên mặt nước tối trước chùa, phật tử mặc áo trắng đứng nhìn',
+    alt: 'Đông đảo phật tử vây quanh hồ nước, thả những ngọn đèn hoa đăng vàng và đèn hoa sen phát sáng trên mặt nước trong đêm',
     aspect: '4/3',
-    caption: 'Fig. 15 — Mùa Vu Lan, mỗi ngọn đèn là lời tri ân cha mẹ và người thân.',
+    caption: 'Fig. 15 — Mỗi ngọn đèn là một lời nguyện: tri ân cha mẹ, người thân và muôn loài.',
     contemplation:
       'Nhìn đèn trôi trên nước, hãy gửi một lời cảm ơn đến người đã nuôi dưỡng mình.',
   },
