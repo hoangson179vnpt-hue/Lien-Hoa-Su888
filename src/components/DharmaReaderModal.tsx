@@ -230,7 +230,7 @@ export function DharmaReaderModal({
                   src={talk.image}
                   alt={talk.imageAlt ?? talk.title}
                   title={talk.title}
-                  className="h-64 w-full object-cover sm:h-72"
+                  className="h-64 w-full object-cover object-[50%_22%] sm:h-72"
                 />
               </figure>
             )}
