@@ -87,7 +87,7 @@ export function PilgrimageSection() {
           {videos.map((v) => (
             <figure
               key={v.id}
-              className="overflow-hidden rounded-xl border border-[#E6DFD3] bg-white"
+              className="overflow-hidden rounded-xl border border-[#E6DFD3] lotus-card"
             >
               <video
                 controls
@@ -117,7 +117,7 @@ export function PilgrimageSection() {
               type="button"
               onClick={() => setOpenIndex(i)}
               aria-label={`Xem ảnh: ${p.title}`}
-              className="group mb-4 block w-full break-inside-avoid overflow-hidden rounded-xl border border-[#E6DFD3] bg-white text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#78350F]"
+              className="group mb-4 block w-full break-inside-avoid overflow-hidden rounded-xl border border-[#E6DFD3] lotus-card text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#78350F]"
             >
               <img
                 src={p.src}

@@ -75,3 +75,21 @@
   background-position: 110px 110px;
   background-repeat: repeat;
 }
+
+/* Hoa sen nâu trong khung chữ (thẻ bài, kinh, thơ, video) */
+.lotus-card {
+  background-color: #FDFBF7;
+  background-image: url('/patterns/hoa-sen.svg');
+  background-size: 150px 150px;
+  background-position: 20px 20px;
+}
+
+/* Khung đọc dài: hoa sen nhạt hơn để không cản chữ */
+.lotus-card-soft {
+  background-color: #FDFBF7;
+  background-image:
+    linear-gradient(rgba(253, 251, 247, 0.6), rgba(253, 251, 247, 0.6)),
+    url('/patterns/hoa-sen.svg');
+  background-size: auto, 150px 150px;
+  background-position: 0 0, 20px 20px;
+}

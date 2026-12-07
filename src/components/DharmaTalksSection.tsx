@@ -118,7 +118,7 @@ export function DharmaTalksSection({
         ) : (
           <div className="mt-10 space-y-10">
             {leadTalk && (
-              <article className="grid grid-cols-1 gap-8 rounded-xl border border-[#E6DFD3] bg-white p-6 lg:grid-cols-12 lg:items-stretch lg:p-8">
+              <article className="grid grid-cols-1 gap-8 rounded-xl border border-[#E6DFD3] lotus-card p-6 lg:grid-cols-12 lg:items-stretch lg:p-8">
                 <div className="flex flex-col justify-between lg:col-span-7">
                   <div>
                     <div className="flex flex-wrap items-center gap-2 text-xs text-[#78716C]">
@@ -205,7 +205,7 @@ export function DharmaTalksSection({
                   return (
                     <article
                       key={talk.id}
-                      className="flex flex-col justify-between rounded-xl border border-[#E6DFD3] bg-white p-6 transition-colors hover:border-[#C5B9A5]"
+                      className="flex flex-col justify-between rounded-xl border border-[#E6DFD3] lotus-card p-6 transition-colors hover:border-[#C5B9A5]"
                     >
                       <div>
                         <div className="flex flex-wrap items-center gap-2 text-xs text-[#78716C]">

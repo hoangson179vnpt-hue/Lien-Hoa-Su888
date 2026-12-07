@@ -94,7 +94,7 @@ export function SutraSection({
                     className={`w-full rounded-xl border p-4 text-left transition-colors cursor-pointer ${
                       isSelected
                         ? 'border-[#78350F] bg-[#F4EFE6]'
-                        : 'border-[#E6DFD3] bg-white hover:border-[#C5B9A5]'
+                        : 'border-[#E6DFD3] lotus-card hover:border-[#C5B9A5]'
                     }`}
                   >
                     <p className="text-xs tabular-nums text-[#78716C]">
@@ -170,7 +170,7 @@ export function SutraSection({
           </div>
 
           {/* Right Pane: Sutra Reader */}
-          <article className="rounded-xl border border-[#E6DFD3] bg-white p-6 sm:p-10 lg:col-span-8">
+          <article className="rounded-xl border border-[#E6DFD3] lotus-card-soft p-6 sm:p-10 lg:col-span-8">
             <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#E6DFD3] pb-6">
               <div>
                 <p className="text-xs text-[#78716C]">
