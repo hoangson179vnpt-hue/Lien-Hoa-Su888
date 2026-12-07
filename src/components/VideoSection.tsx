@@ -39,7 +39,7 @@ export function VideoSection({
             return (
               <article
                 key={video.id}
-                className="flex flex-col overflow-hidden rounded-xl border border-[#E6DFD3] bg-[#FBF9F5] transition-colors hover:border-[#C5B9A5]"
+                className="flex flex-col overflow-hidden rounded-xl border border-[#E6DFD3] lotus-card transition-colors hover:border-[#C5B9A5]"
               >
                 <div className="relative aspect-video overflow-hidden bg-[#1C1917]">
                   <ArchivalImage

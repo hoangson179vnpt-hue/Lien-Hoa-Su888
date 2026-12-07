@@ -46,7 +46,7 @@ export function PoetryAndGallerySection({
             return (
               <article
                 key={poem.id}
-                className="flex flex-col justify-between rounded-xl border border-[#E6DFD3] bg-[#FBF9F5] p-6"
+                className="flex flex-col justify-between rounded-xl border border-[#E6DFD3] lotus-card p-6"
               >
                 <div>
                   <div className="flex items-start justify-between gap-2">
@@ -125,7 +125,7 @@ export function PoetryAndGallerySection({
             return (
               <figure
                 key={artwork.id}
-                className="flex flex-col overflow-hidden rounded-xl border border-[#E6DFD3] bg-[#FBF9F5]"
+                className="flex flex-col overflow-hidden rounded-xl border border-[#E6DFD3] lotus-card"
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-[#EDE6DA]">
                   <ArchivalImage
