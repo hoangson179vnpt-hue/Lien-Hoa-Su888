@@ -24,14 +24,14 @@ export function PoetryAndGallerySection({
   const [expandedPoemId, setExpandedPoemId] = useState<string | null>(poems[0]?.id ?? null);
 
   return (
-    <section id="tho-va-anh" className="bg-[#F4EFE6]/45 py-16">
+    <section id="tho-va-anh" className="lotus-section py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         {/* Part A: Zen & Buddhist Poetry */}
         <div className="lotus-heading border-b border-[#E6DFD3]">
-          <p className="text-xs font-medium tracking-wide text-[#78350F]">
+          <p className="text-xs font-medium tracking-wide text-[#B45309]">
             04 · Thi Ca Thiền Vị
           </p>
-          <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#1C1917] sm:text-4xl">
+          <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
             Thơ Thiền &amp; Kệ Tụng Cổ Kim
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#57534E]">
@@ -108,10 +108,10 @@ export function PoetryAndGallerySection({
 
         {/* Part B: Buddha Art & Sacred Photography Gallery */}
         <div id="hinh-anh-phat" className="lotus-heading mt-20 border-b border-[#E6DFD3]">
-          <p className="text-xs font-medium tracking-wide text-[#78350F]">
+          <p className="text-xs font-medium tracking-wide text-[#B45309]">
             05 · Triển Lãm Tôn Ảnh &amp; Thiền Tự
           </p>
-          <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#1C1917] sm:text-4xl">
+          <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
             Hình Ảnh Đức Phật &amp; Không Gian Tĩnh Lặng
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#57534E]">

@@ -67,3 +67,11 @@
     background-size: 120px 120px;
   }
 }
+
+/* Hoa sen nâu (cũ) phủ nền các chuyên mục, đan xen với hoa sen vàng của nền trang */
+.lotus-section {
+  background-image: url('/patterns/hoa-sen-nen.svg');
+  background-size: 220px 220px;
+  background-position: 110px 110px;
+  background-repeat: repeat;
+}
