@@ -1,6 +1,6 @@
 // Service worker của Góc An Nhiên: giúp app mở được khi mất mạng.
 // Khi sửa nội dung app, đổi số phiên bản bên dưới để máy người dùng tải bản mới.
-const VERSION = 'v19';
+const VERSION = 'v20';
 const CACHE = `lien-hoa-su-${VERSION}`;
 const OFFLINE_URLS = ['/', '/index.html', '/manifest.json', '/favicon.ico', '/icon-192x192.png'];
 
@@ -43,8 +43,14 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put('/index.html', copy));
+          // Chỉ lưu trang hợp lệ, không lưu trang lỗi (tránh mở app ra màn hình trắng).
+          if (res.status === 200) {
+            const copy = res.clone();
+            caches
+              .open(CACHE)
+              .then((c) => c.put('/index.html', copy))
+              .catch(() => {});
+          }
           return res;
         })
         .catch(() => caches.match('/index.html').then((r) => r || caches.match('/'))),
@@ -57,14 +63,18 @@ self.addEventListener('fetch', (event) => {
     caches.match(req).then((cached) => {
       const network = fetch(req)
         .then((res) => {
-          if (res.status === 200) {
+          // Tệp JS/CSS/ảnh mà máy chủ trả về trang HTML (tệp cũ đã bị xóa sau khi cập nhật)
+          // thì không lưu và coi như lỗi, để không làm hỏng bộ nhớ đệm.
+          const type = res.headers.get('content-type') || '';
+          const wrongHtml = type.includes('text/html') && req.destination !== 'document';
+          if (res.status === 200 && !wrongHtml) {
             const copy = res.clone();
             caches
               .open(CACHE)
               .then((c) => c.put(req, copy))
               .catch(() => {});
           }
-          return res;
+          return wrongHtml ? cached || Response.error() : res;
         })
         .catch(() => cached || Response.error());
       return cached || network;
