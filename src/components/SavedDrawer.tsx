@@ -146,7 +146,7 @@ export function SavedDrawer({
                       <p className="text-[11px] font-medium tracking-wide text-[#78350F]">
                         {TYPE_LABELS[item.type]}
                       </p>
-                      <p className="mt-1 font-serif text-lg font-semibold text-[#1C1917] group-hover:text-[#78350F]">
+                      <p className="mt-1 font-serif text-lg font-semibold text-[#7A1F1F] group-hover:text-[#78350F]">
                         {item.title}
                       </p>
                       <p className="mt-0.5 text-xs text-[#57534E]">{item.subtitle}</p>
@@ -234,7 +234,7 @@ export function SavedDrawer({
                           <p className="text-[11px] text-[#78716C] tabular-nums">
                             {note.createdAt}
                           </p>
-                          <h3 className="mt-0.5 font-serif text-lg font-semibold text-[#1C1917]">
+                          <h3 className="mt-0.5 font-serif text-lg font-semibold text-[#7A1F1F]">
                             {note.title}
                           </h3>
                         </div>

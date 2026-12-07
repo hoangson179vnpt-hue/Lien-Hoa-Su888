@@ -81,7 +81,7 @@ export function PilgrimageSection() {
         </div>
 
         {videos.length > 0 && (
-          <h3 className="mt-10 font-serif text-2xl font-semibold text-[#1C1917]">Video</h3>
+          <h3 className="mt-10 font-serif text-2xl font-semibold text-[#7A1F1F]">Video</h3>
         )}
         <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {videos.map((v) => (
@@ -102,14 +102,14 @@ export function PilgrimageSection() {
                 <source src={v.src} type="video/mp4" />
               </video>
               <figcaption className="p-4">
-                <p className="font-serif text-lg font-semibold text-[#1C1917]">{v.title}</p>
+                <p className="font-serif text-lg font-semibold text-[#7A1F1F]">{v.title}</p>
                 <p className="mt-1 text-xs leading-relaxed text-[#57534E]">{v.description}</p>
               </figcaption>
             </figure>
           ))}
         </div>
 
-        <h3 className="mt-14 font-serif text-2xl font-semibold text-[#1C1917]">Hình ảnh</h3>
+        <h3 className="mt-14 font-serif text-2xl font-semibold text-[#7A1F1F]">Hình ảnh</h3>
         <div className="mt-5 columns-2 gap-4 md:columns-3 lg:columns-4">
           {photos.map((p, i) => (
             <button
@@ -128,7 +128,7 @@ export function PilgrimageSection() {
               />
               <span className="block p-3">
                 <span className="block text-[11px] text-[#78716C]">{p.place} · {p.tag}</span>
-                <span className="mt-0.5 block font-serif text-base font-semibold text-[#1C1917]">
+                <span className="mt-0.5 block font-serif text-base font-semibold text-[#7A1F1F]">
                   {p.title}
                 </span>
               </span>
