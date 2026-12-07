@@ -244,7 +244,7 @@ export default function App() {
               Góc An Nhiên
             </p>
             <p className="mt-1 text-xs text-[#57534E]">
-              Thư viện Phật pháp · Liên Hoa Sư<br />
+              Thư viện Phật pháp<br />
               Kinh Tụng, Thi Ca &amp; Tôn Ảnh Tĩnh Lặng
             </p>
           </div>
