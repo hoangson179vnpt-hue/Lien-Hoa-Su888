@@ -132,7 +132,7 @@ export function PoetryAndGallerySection({
                     src={artwork.image}
                     alt={artwork.alt}
                     title={artwork.title}
-                    className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
+                    className="h-full w-full object-cover object-[50%_22%] transition-transform duration-300 hover:scale-[1.03]"
                   />
                   <button
                     type="button"

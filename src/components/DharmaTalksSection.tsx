@@ -190,7 +190,7 @@ export function DharmaTalksSection({
                         src={leadTalk.image}
                         alt={leadTalk.imageAlt ?? leadTalk.title}
                         title={leadTalk.title}
-                        className="h-full w-full object-cover"
+                        className="h-full w-full object-cover object-[50%_22%]"
                       />
                     </div>
                   </div>
