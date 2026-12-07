@@ -42,14 +42,14 @@ export function PilgrimageSection() {
   const active = openIndex !== null ? photos[openIndex] : null;
 
   return (
-    <section id="phat-tu-di-chua" className="py-16">
+    <section id="phat-tu-di-chua" className="lotus-section py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="lotus-heading flex flex-col gap-6 border-b border-[#E6DFD3] lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-wide text-[#78350F]">
+            <p className="text-xs font-medium tracking-wide text-[#B45309]">
               05 · Phật Tử Đi Chùa
             </p>
-            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#1C1917] sm:text-4xl">
+            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
               Những Chuyến Hành Hương
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#57534E]">

@@ -40,14 +40,14 @@ export function DharmaTalksSection({
   const secondaryTalks = filteredTalks.slice(1);
 
   return (
-    <section id="bai-phap" className="py-16">
+    <section id="bai-phap" className="lotus-section py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="lotus-heading flex flex-col gap-6 border-b border-[#E6DFD3] lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-wide text-[#78350F]">
+            <p className="text-xs font-medium tracking-wide text-[#B45309]">
               01 · Chánh Pháp Khai Thị
             </p>
-            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#1C1917] sm:text-4xl">
+            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
               Bài Pháp Thoại Tuyển Chọn
             </h2>
           </div>

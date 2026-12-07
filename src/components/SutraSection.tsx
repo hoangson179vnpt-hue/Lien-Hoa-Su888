@@ -36,14 +36,14 @@ export function SutraSection({
   };
 
   return (
-    <section id="kinh-phat" className="py-16">
+    <section id="kinh-phat" className="lotus-section py-16">
       <div className="mx-auto max-w-[1200px] px-6">
         <div className="lotus-heading flex flex-col gap-6 border-b border-[#E6DFD3] lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-wide text-[#78350F]">
+            <p className="text-xs font-medium tracking-wide text-[#B45309]">
               03 · Kinh Tạng &amp; Nghi Thức Trì Tụng
             </p>
-            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#1C1917] sm:text-4xl">
+            <h2 className="editorial-balance mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
               Kinh Phật Phổ Thông &amp; Lược Giải
             </h2>
           </div>
@@ -111,7 +111,7 @@ export function SutraSection({
 
             {/* Interactive Chanting Counter & Temple Instruments */}
             <div className="rounded-xl border border-[#E6DFD3] bg-[#F4EFE6]/70 p-6">
-              <p className="text-xs font-medium tracking-wide text-[#78350F]">
+              <p className="text-xs font-medium tracking-wide text-[#B45309]">
                 Trợ Duyên Trì Tụng · Chuỗi 108 Hạt
               </p>
 
@@ -176,7 +176,7 @@ export function SutraSection({
                 <p className="text-xs text-[#78716C]">
                   {activeSutra.paliOrSanskrit} · {activeSutra.tradition}
                 </p>
-                <h3 className="mt-2 font-serif text-3xl font-semibold text-[#1C1917] sm:text-4xl">
+                <h3 className="mt-2 font-serif text-3xl font-semibold text-[#7A1F1F] sm:text-4xl">
                   {activeSutra.title}
                 </h3>
               </div>
@@ -225,7 +225,7 @@ export function SutraSection({
             </div>
 
             <div className="mt-8 rounded-lg bg-[#F4EFE6] px-6 py-4 text-center">
-              <p className="text-xs font-medium tracking-wide text-[#78350F]">
+              <p className="text-xs font-medium tracking-wide text-[#B45309]">
                 Hồi Hướng Công Đức
               </p>
               <p className="mt-1.5 font-serif text-lg italic text-[#292524]">
