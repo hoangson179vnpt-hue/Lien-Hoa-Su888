@@ -18,7 +18,7 @@ Thư viện bài pháp, kinh Phật, thơ thiền và tôn ảnh cho tâm an tĩ
 
 ## Mô tả đầy đủ (tối đa 4000 ký tự)
 
-Góc An Nhiên (Liên Hoa Sư) là thư viện Phật pháp gọn nhẹ, giúp bạn có một góc tĩnh lặng ngay trên điện thoại.
+Góc An Nhiên là thư viện Phật pháp gọn nhẹ, giúp bạn có một góc tĩnh lặng ngay trên điện thoại.
 
 Trong ứng dụng có:
 

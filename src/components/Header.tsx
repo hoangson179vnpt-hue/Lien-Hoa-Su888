@@ -27,7 +27,7 @@ export function Header({ savedCount, onOpenSaved }: HeaderProps) {
         >
           Góc An Nhiên
           <span className="font-sans text-[10px] font-normal tracking-wide text-[#78716C]">
-            Thư viện Phật pháp · Liên Hoa Sư
+            Thư viện Phật pháp
           </span>
         </a>
 
