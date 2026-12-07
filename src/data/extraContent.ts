@@ -1,6 +1,6 @@
 import type { BuddhaArtwork, DharmaTalk, ZenPoem } from '../types/dharma';
 
-/** Hình ảnh trong app: 9 ảnh/tranh sưu tầm (jpg) và 1 hình minh họa vector tự vẽ (dauNam). */
+/** Hình ảnh trong app: các ảnh/tranh sưu tầm (jpg) do người dùng cung cấp. */
 export const EXTRA_IMAGES = {
   diaTang: '/images/dia-tang-bo-tat.jpg',
   quanAm: '/images/quan-the-am-binh-duong-lieu.jpg',
@@ -11,7 +11,7 @@ export const EXTRA_IMAGES = {
   chuaNui: '/images/chua-nui-suong-mu.jpg',
   dangHuong: '/images/phat-tu-dang-huong.jpg',
   vuLan: '/images/le-vu-lan-hoa-dang.jpg',
-  dauNam: '/images/di-chua-dau-nam.svg',
+  dauNam: '/images/di-chua-dau-nam.jpg',
 } as const;
 
 export const EXTRA_TALKS: DharmaTalk[] = [
@@ -299,11 +299,11 @@ export const EXTRA_ARTWORKS: BuddhaArtwork[] = [
     id: 'art-di-chua-dau-nam',
     accessionNo: 'LHT.2026.16',
     title: 'Gia Đình Đi Chùa Đầu Năm',
-    subject: 'Cảnh phật tử đi chùa ngày Tết',
-    medium: 'Tranh minh họa vector do Góc An Nhiên vẽ',
-    lighting: 'Nắng xuân và hoa mai vàng',
+    subject: 'Phật tử đi chùa ngày đầu năm',
+    medium: 'Ảnh sưu tầm',
+    lighting: 'Nắng xuân và hoa cúc vàng',
     image: EXTRA_IMAGES.dauNam,
-    alt: 'Một nhóm phật tử mặc áo dài và áo ấm đi chùa đầu năm bên những cành mai vàng nở rộ',
+    alt: 'Đông đảo phật tử đi chùa đầu năm quanh tượng Quán Thế Âm trắng, hoa cúc vàng, đèn lồng đỏ và cờ Phật giáo trên sân chùa',
     aspect: '4/3',
     caption: 'Fig. 16 — Đầu năm đi chùa, cầu một năm bình an và nhiều niệm lành.',
     contemplation:
