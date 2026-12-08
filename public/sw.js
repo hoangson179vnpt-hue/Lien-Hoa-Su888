@@ -1,6 +1,6 @@
 // Service worker của Góc An Nhiên: giúp app mở được khi mất mạng.
 // Khi sửa nội dung app, đổi số phiên bản bên dưới để máy người dùng tải bản mới.
-const VERSION = 'v32';
+const VERSION = 'v33';
 const CACHE = `lien-hoa-su-${VERSION}`;
 const OFFLINE_URLS = ['/', '/index.html', '/manifest.json', '/favicon.ico', '/icon-192x192.png'];
 
