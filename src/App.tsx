@@ -32,6 +32,8 @@ import { SutraSection } from './components/SutraSection';
 import { PoetryAndGallerySection } from './components/PoetryAndGallerySection';
 import { LotusDivider, LotusMark } from './components/LotusOrnament';
 import { PilgrimageSection } from './components/PilgrimageSection';
+import { TodaySection } from './components/TodaySection';
+import { AboutSection } from './components/AboutSection';
 import { ArtworkLightboxModal } from './components/ArtworkLightboxModal';
 import { SavedDrawer } from './components/SavedDrawer';
 
@@ -194,6 +196,10 @@ export default function App() {
 
         <LotusDivider />
 
+        <TodaySection />
+
+        <LotusDivider />
+
         <DharmaTalksSection
           talks={DHARMA_TALKS}
           savedItems={savedItems}
@@ -237,6 +243,10 @@ export default function App() {
         <LotusDivider />
 
         <PilgrimageSection />
+
+        <LotusDivider />
+
+        <AboutSection />
       </main>
 
       <footer className="relative border-t border-[#E6DFD3] bg-[#FBF9F5]/90 py-10">
@@ -267,6 +277,9 @@ export default function App() {
             </a>
             <a href="#phat-tu-di-chua" className="hover:text-[#78350F]">
               Phật Tử Đi Chùa
+            </a>
+            <a href="#gioi-thieu" className="hover:text-[#78350F]">
+              Giới thiệu &amp; nguồn nội dung
             </a>
             <a href="/chinh-sach-quyen-rieng-tu.html" className="hover:text-[#78350F]">
               Chính sách quyền riêng tư
