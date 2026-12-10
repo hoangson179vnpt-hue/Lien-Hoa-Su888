@@ -1,11 +1,11 @@
 const SOURCES: { title: string; body: string }[] = [
   {
-    title: 'Bài pháp, truyện, thơ và lời nhắc hằng ngày',
-    body: 'Do Góc An Nhiên biên soạn, kể lại hoặc sáng tác, lấy cảm hứng từ giáo lý và các tích truyện Phật giáo. Nội dung dùng để tham khảo và tu học, không phải bản dịch hay bản trích từ một cuốn sách cụ thể.',
+    title: 'Bài pháp, bài thiền dẫn, truyện, thơ và lời nhắc hằng ngày',
+    body: 'Do Góc An Nhiên biên soạn, kể lại hoặc sáng tác (không phải lời của một vị thầy cụ thể), lấy cảm hứng từ giáo lý và các tích truyện Phật giáo. Nội dung dùng để tham khảo và tu học, không phải bản dịch hay bản trích từ một cuốn sách cụ thể.',
   },
   {
-    title: 'Kinh Phật',
-    body: 'Các bài kinh phục vụ việc đọc và tụng niệm. Nếu bạn thấy cần chỉnh sửa hoặc ghi nguồn một bản dịch, xin liên hệ để chúng tôi cập nhật.',
+    title: 'Kinh Phật và thơ thiền cổ',
+    body: 'Thơ thiền cổ (Mãn Giác, Trần Nhân Tông, Không Lộ, Huyền Quang) là di sản văn học đã thuộc phạm vi công cộng; phần chiêm nghiệm đi kèm do Góc An Nhiên viết. Các bài kinh phục vụ việc đọc và tụng niệm, dùng bản Việt ngữ phổ thông và có thể khác đôi chút so với bản của từng dịch giả hay từng chùa. Nếu bạn thấy cần chỉnh sửa hoặc ghi nguồn, xin liên hệ để chúng tôi cập nhật.',
   },
   {
     title: 'Hình minh họa Phật, Bồ Tát và cảnh chùa',
