@@ -5,7 +5,8 @@ export type DharmaCategory =
   | 'Thiền Quán'
   | 'Tứ Diệu Đế'
   | 'Bát Chánh Đạo'
-  | 'Đời Sống Tỉnh Thức';
+  | 'Đời Sống Tỉnh Thức'
+  | 'Truyện Nhân Quả';
 
 export interface DharmaTalk {
   id: string;

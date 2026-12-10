@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Bookmark, Moon, Sun, Volume2, X } from 'lucide-react';
+import { Bookmark, Headphones, Moon, Square, Sun, Volume2, X } from 'lucide-react';
 import type { DharmaTalk } from '../types/dharma';
 import { calculateReadingProgress } from '../utils/library';
 import { playSingingBowl } from '../utils/sound';
@@ -24,6 +24,43 @@ export function DharmaReaderModal({
   const [nightMode, setNightMode] = useState(false);
   const [progress, setProgress] = useState(0);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
+  const [speaking, setSpeaking] = useState(false);
+  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+
+  const stopSpeaking = () => {
+    if (canSpeak) window.speechSynthesis.cancel();
+    setSpeaking(false);
+  };
+
+  const startSpeaking = () => {
+    if (!canSpeak || !talk) return;
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const voice = synth.getVoices().find((v) => v.lang.toLowerCase().startsWith('vi'));
+    const parts = [talk.title, ...talk.paragraphs, `Điều rút ra. ${talk.takeaways.join('. ')}`];
+    parts.forEach((text, i) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'vi-VN';
+      if (voice) u.voice = voice;
+      u.rate = 0.9;
+      if (i === parts.length - 1) {
+        u.onend = () => setSpeaking(false);
+        u.onerror = () => setSpeaking(false);
+      }
+      synth.speak(u);
+    });
+    setSpeaking(true);
+  };
+
+  // Dừng đọc khi đóng bài hoặc đổi sang bài khác.
+  useEffect(() => {
+    return () => {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      setSpeaking(false);
+    };
+  }, [talk]);
 
   useEffect(() => {
     if (!talk) return;
@@ -148,6 +185,24 @@ export function DharmaReaderModal({
               {nightMode ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
               <span>{nightMode ? 'Giấy Sáng' : 'Đọc Đêm'}</span>
             </button>
+
+            {canSpeak && (
+              <button
+                type="button"
+                onClick={speaking ? stopSpeaking : startSpeaking}
+                aria-label={speaking ? 'Dừng đọc' : 'Nghe đọc bài này'}
+                className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-3 text-xs font-medium cursor-pointer ${
+                  speaking
+                    ? 'border-[#78350F] bg-[#78350F] text-[#FBF9F5]'
+                    : nightMode
+                      ? 'border-stone-700 bg-stone-900 text-stone-200 hover:bg-stone-800'
+                      : 'border-[#D6CEBE] bg-white text-[#57534E] hover:text-[#1C1917]'
+                }`}
+              >
+                {speaking ? <Square className="h-3.5 w-3.5" /> : <Headphones className="h-3.5 w-3.5" />}
+                <span>{speaking ? 'Dừng' : 'Nghe'}</span>
+              </button>
+            )}
 
             <button
               type="button"
