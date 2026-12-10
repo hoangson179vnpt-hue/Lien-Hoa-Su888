@@ -8,6 +8,7 @@ interface HeaderProps {
 
 const NAV_LINKS = [
   { href: '#trang-chu', label: 'Trang Chủ' },
+  { href: '#hom-nay', label: 'Hôm Nay' },
   { href: '#bai-phap', label: 'Bài Pháp' },
   { href: '#video-phat-phap', label: 'Video' },
   { href: '#kinh-phat', label: 'Kinh Phật' },
