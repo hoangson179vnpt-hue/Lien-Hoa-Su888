@@ -5,7 +5,7 @@ const SOURCES: { title: string; body: string }[] = [
   },
   {
     title: 'Kinh Phật và thơ thiền cổ',
-    body: 'Thơ thiền cổ (Mãn Giác, Trần Nhân Tông, Không Lộ, Huyền Quang) là di sản văn học đã thuộc phạm vi công cộng; phần chiêm nghiệm đi kèm do Góc An Nhiên viết. Các bài kinh phục vụ việc đọc và tụng niệm, dùng bản Việt ngữ phổ thông và có thể khác đôi chút so với bản của từng dịch giả hay từng chùa. Nếu bạn thấy cần chỉnh sửa hoặc ghi nguồn, xin liên hệ để chúng tôi cập nhật.',
+    body: 'Thơ thiền cổ (Mãn Giác, Trần Nhân Tông, Không Lộ, Huyền Quang) là di sản văn học đã thuộc phạm vi công cộng; phần chiêm nghiệm đi kèm do Góc An Nhiên viết. Các bài kinh trong ứng dụng do Góc An Nhiên biên soạn lại bằng tiếng Việt từ những bài kinh phổ biến, để dễ đọc và tụng niệm hằng ngày. Văn bản có thể khác bản của từng thầy, từng chùa; khi tụng chính thức hoặc nghiên cứu, bạn nên đối chiếu với bản kinh của chùa hoặc bản in uy tín. Nếu bạn thấy cần sửa, xin liên hệ để chúng tôi cập nhật.',
   },
   {
     title: 'Hình minh họa Phật, Bồ Tát và cảnh chùa',
