@@ -298,7 +298,7 @@ const BASE_BUDDHIST_SUTRAS: BuddhistSutra[] = [
     id: 'sutra-bat-nha',
     title: 'Bát Nhã Ba La Mật Đa Tâm Kinh',
     paliOrSanskrit: 'Prajñāpāramitā Hṛdaya Sūtra',
-    tradition: 'Đại Thừa · Bản Việt dịch phổ thông',
+    tradition: 'Đại Thừa · Bản Việt ngữ Góc An Nhiên biên soạn',
     chantMinutes: 5,
     openingInvocation: 'Nam Mô Bổn Sư Thích Ca Mâu Ni Phật (3 lần)',
     verses: [
@@ -344,7 +344,7 @@ const BASE_BUDDHIST_SUTRAS: BuddhistSutra[] = [
     id: 'sutra-tu-bi',
     title: 'Kinh Từ Bi (Karanīya Mettā Sutta)',
     paliOrSanskrit: 'Kinh Tạng Pāli · Tiểu Bộ Kinh',
-    tradition: 'Nguyên Thủy · Bản dịch Việt ngữ',
+    tradition: 'Nguyên Thủy · Bản Việt ngữ Góc An Nhiên biên soạn',
     chantMinutes: 6,
     openingInvocation: 'Nam Mô Từ Bi Giáo Chủ Thích Ca Mâu Ni Phật',
     verses: [
@@ -383,7 +383,7 @@ const BASE_BUDDHIST_SUTRAS: BuddhistSutra[] = [
     id: 'sutra-phuoc-duc',
     title: 'Kinh Phước Đức (Maṅgala Sutta)',
     paliOrSanskrit: 'Kinh Tạng Pāli · Tập Kinh (Sutta Nipāta)',
-    tradition: 'Nguyên Thủy · Bản dịch Việt ngữ',
+    tradition: 'Nguyên Thủy · Bản Việt ngữ Góc An Nhiên biên soạn',
     chantMinutes: 5,
     openingInvocation: 'Kính lễ Đức Thế Tôn, Bậc Ứng Cúng, Chánh Biến Tri',
     verses: [
