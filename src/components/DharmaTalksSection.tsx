@@ -17,6 +17,7 @@ const CATEGORIES: DharmaCategory[] = [
   'Tứ Diệu Đế',
   'Bát Chánh Đạo',
   'Đời Sống Tỉnh Thức',
+  'Truyện Nhân Quả',
 ];
 
 export function DharmaTalksSection({

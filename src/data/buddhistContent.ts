@@ -6,6 +6,7 @@ import type {
   ZenPoem,
 } from '../types/dharma';
 import { EXTRA_ARTWORKS, EXTRA_POEMS, EXTRA_TALKS } from './extraContent';
+import { STORY_TALKS } from './storiesContent';
 import { EXTRA_SUTRAS } from './extraSutras';
 
 export const IMAGES = {
@@ -641,7 +642,7 @@ const BASE_BUDDHA_ARTWORKS: BuddhaArtwork[] = [
   },
 ];
 
-export const DHARMA_TALKS: DharmaTalk[] = [...BASE_DHARMA_TALKS, ...EXTRA_TALKS];
+export const DHARMA_TALKS: DharmaTalk[] = [...BASE_DHARMA_TALKS, ...EXTRA_TALKS, ...STORY_TALKS];
 
 export const BUDDHIST_SUTRAS: BuddhistSutra[] = [...BASE_BUDDHIST_SUTRAS, ...EXTRA_SUTRAS];
 
