@@ -1,9 +1,11 @@
-import { useState } from 'react';
-import { Bookmark, RotateCcw, Volume2 } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Bookmark, Headphones, RotateCcw, Share2, Square, Volume2 } from 'lucide-react';
 import type { BuddhistSutra, SavedItemRef } from '../types/dharma';
 import { isItemSaved } from '../utils/library';
 import type { ChantCounterState } from '../utils/library';
 import { playSingingBowl, playWoodenFish } from '../utils/sound';
+import { canSpeak, speakParts, stopSpeech } from '../utils/speech';
+import { shareText } from '../utils/share';
 
 interface SutraSectionProps {
   sutras: BuddhistSutra[];
@@ -24,6 +26,15 @@ export function SutraSection({
 }: SutraSectionProps) {
   const [selectedId, setSelectedId] = useState(sutras[0]?.id ?? '');
   const [showCommentary, setShowCommentary] = useState(true);
+  const [speaking, setSpeaking] = useState(false);
+  const [shareNote, setShareNote] = useState('');
+
+  // Dừng đọc khi đổi sang bài kinh khác hoặc rời trang.
+  useEffect(() => {
+    stopSpeech();
+    setSpeaking(false);
+    return () => stopSpeech();
+  }, [selectedId]);
 
   const activeSutra = sutras.find((s) => s.id === selectedId) ?? sutras[0];
   if (!activeSutra) return null;
@@ -181,6 +192,54 @@ export function SutraSection({
                 </h3>
               </div>
 
+              <div className="flex flex-wrap items-center gap-2">
+              {canSpeak() && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (speaking) {
+                      stopSpeech();
+                      setSpeaking(false);
+                      return;
+                    }
+                    speakParts(
+                      [
+                        activeSutra.title,
+                        activeSutra.openingInvocation,
+                        ...activeSutra.verses.map((v) => v.stanza),
+                        activeSutra.closingDedication,
+                      ],
+                      () => setSpeaking(false),
+                    );
+                    setSpeaking(true);
+                  }}
+                  aria-label={speaking ? 'Dừng đọc kinh' : 'Nghe đọc kinh'}
+                  className={`inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-xs font-medium cursor-pointer ${
+                    speaking
+                      ? 'border-[#78350F] bg-[#78350F] text-[#FBF9F5]'
+                      : 'border-[#D6CEBE] bg-white text-[#57534E] hover:text-[#1C1917]'
+                  }`}
+                >
+                  {speaking ? <Square className="h-3.5 w-3.5" /> : <Headphones className="h-3.5 w-3.5" />}
+                  <span>{speaking ? 'Dừng' : 'Nghe đọc'}</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={async () => {
+                  const note = await shareText(
+                    activeSutra.title,
+                    `${activeSutra.title} · Góc An Nhiên\n${activeSutra.openingInvocation}`,
+                  );
+                  setShareNote(note);
+                  if (note) window.setTimeout(() => setShareNote(''), 3500);
+                }}
+                aria-label="Chia sẻ bài kinh"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#D6CEBE] bg-white px-4 py-2 text-xs font-medium text-[#57534E] cursor-pointer hover:text-[#1C1917]"
+              >
+                <Share2 className="h-3.5 w-3.5" />
+                <span>{shareNote ? 'Đã chép' : 'Chia sẻ'}</span>
+              </button>
               <button
                 type="button"
                 onClick={() => onToggleSave(activeSutra)}
@@ -193,6 +252,7 @@ export function SutraSection({
                 <Bookmark className="h-3.5 w-3.5" fill={saved ? 'currentColor' : 'none'} />
                 <span>{saved ? 'Đã Lưu Kinh' : 'Lưu Bộ Kinh'}</span>
               </button>
+              </div>
             </div>
 
             <p className="mt-6 text-center font-serif text-lg italic text-[#78350F]">

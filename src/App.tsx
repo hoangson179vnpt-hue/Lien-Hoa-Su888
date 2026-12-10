@@ -34,6 +34,8 @@ import { LotusDivider, LotusMark } from './components/LotusOrnament';
 import { PilgrimageSection } from './components/PilgrimageSection';
 import { TodaySection } from './components/TodaySection';
 import { AboutSection } from './components/AboutSection';
+import { MeditationTimer } from './components/MeditationTimer';
+import { SearchModal, type SearchEntry } from './components/SearchModal';
 import { ArtworkLightboxModal } from './components/ArtworkLightboxModal';
 import { SavedDrawer } from './components/SavedDrawer';
 
@@ -68,6 +70,7 @@ export default function App() {
   const [activeVideo, setActiveVideo] = useState<DharmaVideo | null>(null);
   const [activeArtwork, setActiveArtwork] = useState<BuddhaArtwork | null>(null);
   const [savedDrawerOpen, setSavedDrawerOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
     try {
@@ -148,6 +151,32 @@ export default function App() {
     );
   };
 
+  const searchEntries: SearchEntry[] = [
+    ...DHARMA_TALKS.map((t) => ({ id: t.id, kind: 'talk' as const, title: t.title, hint: `${t.category} · ${t.subtitle}` })),
+    ...DHARMA_VIDEOS.map((v) => ({ id: v.id, kind: 'video' as const, title: v.title, hint: v.topic })),
+    ...BUDDHIST_SUTRAS.map((k) => ({ id: k.id, kind: 'sutra' as const, title: k.title, hint: k.tradition })),
+    ...ZEN_POEMS.map((p) => ({ id: p.id, kind: 'poem' as const, title: p.title, hint: p.author })),
+    ...BUDDHA_ARTWORKS.map((a) => ({ id: a.id, kind: 'artwork' as const, title: a.title, hint: a.subject })),
+  ];
+
+  const handlePickSearch = (entry: SearchEntry) => {
+    setSearchOpen(false);
+    if (entry.kind === 'talk') {
+      const found = DHARMA_TALKS.find((t) => t.id === entry.id);
+      if (found) setActiveTalk(found);
+    } else if (entry.kind === 'video') {
+      const found = DHARMA_VIDEOS.find((v) => v.id === entry.id);
+      if (found) setActiveVideo(found);
+    } else if (entry.kind === 'artwork') {
+      const found = BUDDHA_ARTWORKS.find((a) => a.id === entry.id);
+      if (found) setActiveArtwork(found);
+    } else {
+      document
+        .getElementById(entry.kind === 'sutra' ? 'kinh-phat' : 'tho-va-anh')
+        ?.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const handleOpenSavedItem = (item: SavedItemRef) => {
     setSavedDrawerOpen(false);
     if (item.type === 'talk') {
@@ -179,6 +208,7 @@ export default function App() {
       <Header
         savedCount={savedItems.length}
         onOpenSaved={() => setSavedDrawerOpen(true)}
+        onOpenSearch={() => setSearchOpen(true)}
       />
 
       <main>
@@ -197,6 +227,8 @@ export default function App() {
         <LotusDivider />
 
         <TodaySection />
+
+        <MeditationTimer />
 
         <LotusDivider />
 
@@ -287,6 +319,13 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      <SearchModal
+        open={searchOpen}
+        entries={searchEntries}
+        onClose={() => setSearchOpen(false)}
+        onPick={handlePickSearch}
+      />
 
       <DharmaReaderModal
         talk={activeTalk}
