@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, Search, X } from 'lucide-react';
 
 interface HeaderProps {
   savedCount: number;
   onOpenSaved: () => void;
+  onOpenSearch: () => void;
 }
 
 const NAV_LINKS = [
@@ -16,7 +17,7 @@ const NAV_LINKS = [
   { href: '#phat-tu-di-chua', label: 'Đi Chùa' },
 ];
 
-export function Header({ savedCount, onOpenSaved }: HeaderProps) {
+export function Header({ savedCount, onOpenSaved, onOpenSearch }: HeaderProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -48,6 +49,15 @@ export function Header({ savedCount, onOpenSaved }: HeaderProps) {
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            onClick={onOpenSearch}
+            aria-label="Tìm kiếm trong ứng dụng"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[#E6DFD3] text-[#1C1917] cursor-pointer hover:bg-[#F4EFE6]"
+          >
+            <Search className="h-5 w-5" />
+          </button>
+
           <button
             type="button"
             onClick={onOpenSaved}

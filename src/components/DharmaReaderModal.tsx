@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { Bookmark, Headphones, Moon, Square, Sun, Volume2, X } from 'lucide-react';
+import { Bookmark, Headphones, Moon, Share2, Square, Sun, Volume2, X } from 'lucide-react';
 import type { DharmaTalk } from '../types/dharma';
 import { calculateReadingProgress } from '../utils/library';
 import { playSingingBowl } from '../utils/sound';
+import { shareText } from '../utils/share';
 import { ArchivalImage } from './ArchivalImage';
 
 interface DharmaReaderModalProps {
@@ -25,6 +26,7 @@ export function DharmaReaderModal({
   const [progress, setProgress] = useState(0);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const [speaking, setSpeaking] = useState(false);
+  const [shareNote, setShareNote] = useState('');
   const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
   const stopSpeaking = () => {
@@ -203,6 +205,29 @@ export function DharmaReaderModal({
                 <span>{speaking ? 'Dừng' : 'Nghe'}</span>
               </button>
             )}
+
+            <button
+              type="button"
+              onClick={async () => {
+                if (!talk) return;
+                const note = await shareText(
+                  talk.title,
+                  `“${talk.pullQuote}”\n${talk.title} · Góc An Nhiên`,
+                );
+                setShareNote(note);
+                if (note) window.setTimeout(() => setShareNote(''), 3500);
+              }}
+              aria-label="Chia sẻ bài này"
+              title={shareNote || 'Chia sẻ bài này'}
+              className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-3 text-xs font-medium cursor-pointer ${
+                nightMode
+                  ? 'border-stone-700 bg-stone-900 text-stone-200 hover:bg-stone-800'
+                  : 'border-[#D6CEBE] bg-white text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              <Share2 className="h-3.5 w-3.5" />
+              <span>{shareNote ? 'Đã chép' : 'Chia sẻ'}</span>
+            </button>
 
             <button
               type="button"
