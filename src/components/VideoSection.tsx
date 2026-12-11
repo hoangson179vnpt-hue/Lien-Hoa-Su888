@@ -46,18 +46,18 @@ export function VideoSection({
                     src={video.thumbnail}
                     alt={video.thumbnailAlt}
                     title={video.title}
-                    className="h-full w-full object-cover opacity-95"
+                    className="h-full w-full object-cover object-[50%_28%]"
                   />
                   <div
-                    className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"
+                    className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"
                     aria-hidden="true"
                   />
                   <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 text-white">
                     <div>
-                      <p className="text-xs text-stone-200">
+                      <p className="text-xs text-white [text-shadow:0_1px_4px_rgba(0,0,0,0.65)]">
                         {video.topic} · <span className="tabular-nums">{formatDuration(video.durationSec)}</span>
                       </p>
-                      <h3 className="mt-1 font-serif text-2xl font-semibold leading-snug text-[#7A1F1F]">
+                      <h3 className="mt-1 font-serif text-2xl font-semibold leading-snug text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.65)]">
                         {video.title}
                       </h3>
                     </div>

@@ -140,8 +140,8 @@ export const DHARMA_VIDEOS: DharmaVideo[] = [
     topic: 'Hướng dẫn thực hành',
     durationSec: 45,
     publishedDate: 'Tháng 11, 2026',
-    thumbnail: IMAGES.heroSanctuary,
-    thumbnailAlt: 'Tôn tượng Đức Phật Thích Ca giữa sân chùa tĩnh lặng trong nắng sớm',
+    thumbnail: '/images/phat-hao-quang.jpg',
+    thumbnailAlt: 'Đức Phật vàng ngồi thiền trên đài sen, hào quang rực sáng giữa mây núi',
     description:
       'Bài thiền dẫn ngắn giúp thả lỏng thân thể, điều hòa hơi thở và lắng dịu tâm trí sau một ngày làm việc.',
     cues: [
@@ -184,8 +184,8 @@ export const DHARMA_VIDEOS: DharmaVideo[] = [
     topic: 'Pháp thoại ngắn',
     durationSec: 40,
     publishedDate: 'Tháng 10, 2026',
-    thumbnail: IMAGES.lotusDawn,
-    thumbnailAlt: 'Hồ sen nở rộ trong ánh bình minh yên bình',
+    thumbnail: '/images/cuc-lac.jpg',
+    thumbnailAlt: 'Hồ sen hồng trước cung điện vàng trong ánh hoàng hôn',
     description:
       'Suy ngẫm về vẻ đẹp của hoa sen và bài học buông xả những chấp niệm để tâm hồn luôn thanh thoát.',
     cues: [
@@ -222,8 +222,8 @@ export const DHARMA_VIDEOS: DharmaVideo[] = [
     topic: 'Tọa thiền buổi tối',
     durationSec: 36,
     publishedDate: 'Tháng 10, 2026',
-    thumbnail: IMAGES.candlelight,
-    thumbnailAlt: 'Tôn tượng Đức Phật dưới ánh nến sáp ong ấm áp trong chánh điện',
+    thumbnail: '/images/dang-huong.jpg',
+    thumbnailAlt: 'Phật tử dâng hương trước tôn tượng Đức Phật vàng giữa hoa sen và hoa ly',
     description:
       'Khoảnh khắc lắng tâm cuối ngày để nhìn lại ba nghiệp Thân - Khẩu - Ý trong sự bao dung và tỉnh thức.',
     cues: [
@@ -260,8 +260,8 @@ export const DHARMA_VIDEOS: DharmaVideo[] = [
     topic: 'Thiền sinh hoạt',
     durationSec: 36,
     publishedDate: 'Tháng 9, 2026',
-    thumbnail: IMAGES.monasteryMist,
-    thumbnailAlt: 'Hành lang gỗ chùa cổ bên hồ sen trong sương mai',
+    thumbnail: '/images/chua-nui.jpg',
+    thumbnailAlt: 'Phật tử bước lên bậc đá dẫn tới ngôi chùa lớn dưới chân núi, cờ Phật giáo hai bên',
     description:
       'Hướng dẫn đi bộ chánh niệm nơi sân chùa hoặc công viên, đưa tâm an trú vào từng bước chân tiếp xúc mặt đất.',
     cues: [
