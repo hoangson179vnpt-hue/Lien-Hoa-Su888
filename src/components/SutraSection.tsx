@@ -27,6 +27,7 @@ export function SutraSection({
   const [selectedId, setSelectedId] = useState(sutras[0]?.id ?? '');
   const [showCommentary, setShowCommentary] = useState(true);
   const [speaking, setSpeaking] = useState(false);
+  const [noSpeech, setNoSpeech] = useState(false);
   const [shareNote, setShareNote] = useState('');
 
   // Dừng đọc khi đổi sang bài kinh khác hoặc rời trang.
@@ -193,10 +194,15 @@ export function SutraSection({
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
-              {canSpeak() && (
+              {(
                 <button
                   type="button"
                   onClick={() => {
+                    if (!canSpeak()) {
+                      setNoSpeech(true);
+                      window.setTimeout(() => setNoSpeech(false), 5000);
+                      return;
+                    }
                     if (speaking) {
                       stopSpeech();
                       setSpeaking(false);
@@ -221,7 +227,7 @@ export function SutraSection({
                   }`}
                 >
                   {speaking ? <Square className="h-3.5 w-3.5" /> : <Headphones className="h-3.5 w-3.5" />}
-                  <span>{speaking ? 'Dừng' : 'Nghe đọc'}</span>
+                  <span>{noSpeech ? 'Mở bằng Chrome để nghe' : speaking ? 'Dừng' : 'Nghe đọc'}</span>
                 </button>
               )}
               <button
