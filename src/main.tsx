@@ -1,8 +1,13 @@
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
+import { ErrorBoundary } from './components/ErrorBoundary.tsx';
 
-createRoot(document.getElementById('root')!).render(<App />);
+createRoot(document.getElementById('root')!).render(
+  <ErrorBoundary>
+    <App />
+  </ErrorBoundary>,
+);
 
 // Đăng ký service worker để app chạy được khi mất mạng (chỉ ở bản chạy thật).
 // Khi có bản mới, app tự nạp lại một lần để người dùng thấy ngay nội dung mới.

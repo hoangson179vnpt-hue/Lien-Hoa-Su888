@@ -23,6 +23,25 @@
   </head>
   <body class="bg-[#FBF9F5] text-[#1C1917] antialiased selection:bg-[#78350F]/15 selection:text-[#78350F]">
     <div id="root"></div>
+    <script>
+      // Nếu sau 8 giây app vẫn chưa hiện (tệp cũ bị lỗi trong bộ nhớ đệm), hiện nút tải lại.
+      setTimeout(function () {
+        var root = document.getElementById('root');
+        if (root && root.children.length === 0) {
+          root.innerHTML =
+            '<div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:serif;color:#1C1917">' +
+            '<h1 style="color:#78350F;font-size:24px;margin:0 0 12px">Góc An Nhiên</h1>' +
+            '<p style="margin:0 0 20px;max-width:320px">Ứng dụng chưa mở được. Bấm nút để tải lại bản mới nhất.</p>' +
+            '<button id="reset-app" style="background:#78350F;color:#fff;border:0;border-radius:999px;padding:12px 24px;font-size:16px">Tải lại ứng dụng</button></div>';
+          document.getElementById('reset-app').onclick = function () {
+            var jobs = [];
+            if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (r) { return Promise.all(r.map(function (x) { return x.unregister(); })); }));
+            if (window.caches) jobs.push(caches.keys().then(function (k) { return Promise.all(k.map(function (x) { return caches.delete(x); })); }));
+            Promise.all(jobs).catch(function () {}).then(function () { location.reload(); });
+          };
+        }
+      }, 8000);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
