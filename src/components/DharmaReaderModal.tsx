@@ -34,8 +34,15 @@ export function DharmaReaderModal({
     setSpeaking(false);
   };
 
+  const [noSpeech, setNoSpeech] = useState(false);
+
   const startSpeaking = () => {
-    if (!canSpeak || !talk) return;
+    if (!canSpeak) {
+      setNoSpeech(true);
+      window.setTimeout(() => setNoSpeech(false), 5000);
+      return;
+    }
+    if (!talk) return;
     const synth = window.speechSynthesis;
     synth.cancel();
     const voice = synth.getVoices().find((v) => v.lang.toLowerCase().startsWith('vi'));
@@ -188,7 +195,7 @@ export function DharmaReaderModal({
               <span>{nightMode ? 'Giấy Sáng' : 'Đọc Đêm'}</span>
             </button>
 
-            {canSpeak && (
+            {(
               <button
                 type="button"
                 onClick={speaking ? stopSpeaking : startSpeaking}
@@ -202,7 +209,7 @@ export function DharmaReaderModal({
                 }`}
               >
                 {speaking ? <Square className="h-3.5 w-3.5" /> : <Headphones className="h-3.5 w-3.5" />}
-                <span>{speaking ? 'Dừng' : 'Nghe'}</span>
+                <span>{noSpeech ? 'Mở bằng Chrome để nghe' : speaking ? 'Dừng' : 'Nghe'}</span>
               </button>
             )}
 
